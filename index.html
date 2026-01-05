@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Produits</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts - Typographie moderne -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light-theme">
+    <!-- Header avec bouton de bascule de thème -->
+    <header>
+        <h1>Galerie de Produits</h1>
+        <button id="themeToggle" class="theme-toggle" aria-label="Changer le thème">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </header>
+
+    <!-- Conteneur principal de la galerie -->
+    <main class="gallery-container">
+        <!-- Carte Produit 1 -->
+        <div class="product-card" data-animation-delay="0">
+            <div class="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop" 
+                     alt="Montre moderne" 
+                     class="card-image">
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">Montre Premium</h2>
+                <p class="card-description">Design élégant et fonctionnalités avancées pour un style moderne.</p>
+                <div class="card-footer">
+                    <span class="card-price">299€</span>
+                    <button class="card-button">Découvrir</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte Produit 2 -->
+        <div class="product-card" data-animation-delay="0.1">
+            <div class="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop" 
+                     alt="Écouteurs sans fil" 
+                     class="card-image">
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">Écouteurs Pro</h2>
+                <p class="card-description">Qualité sonore exceptionnelle et autonomie longue durée.</p>
+                <div class="card-footer">
+                    <span class="card-price">179€</span>
+                    <button class="card-button">Découvrir</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte Produit 3 -->
+        <div class="product-card" data-animation-delay="0.2">
+            <div class="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop" 
+                     alt="Chaussures sport" 
+                     class="card-image">
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">Chaussures Sport</h2>
+                <p class="card-description">Confort optimal et performance pour vos activités quotidiennes.</p>
+                <div class="card-footer">
+                    <span class="card-price">129€</span>
+                    <button class="card-button">Découvrir</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
